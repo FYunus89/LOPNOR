@@ -1,0 +1,16 @@
+# LOPNOR_signal - psychoacoustic annoyance (C++ port of SQAT)
+# Zwicker1999_Widmann1992: PA = N5 (1 + sqrt(ws^2 + wfr^2))
+#    ws = (S5-1.75)*0.25*log10(N5+10) for S5>1.75 acum,  wfr = 2.18/N5^0.4 (0.4 FS5 + 0.6 R5)
+# More2010: PA = N5 (1 + sqrt(g0 + g1 ws^2 + g2 wfr^2 + g3 wt)),  wt = (1-exp(-g4 N5))^2 (1-exp(-g5 K5))^2
+#    g0..g5 = -0.16 11.48 0.84 1.25 0.29 5.49
+# Di2016: PA = N5 (1 + sqrt(ws^2 + wfr^2 + wt^2)),  wt = 6.41/N5^0.52 K5
+# N5 [sone] = 91.9797
+# S5 [acum] = 1.72307   (DIN 45692 weighting)
+# R5 [asper] = 1.40664
+# FS5 [vacil] = 0.32034
+# K5 [tu] = 0.252266   (tonality_time_skip = 0 s, as in SQAT)
+# PA_scalar: from the percentile values above; PA_mean...PA95: statistics of the instantaneous PA (signals >= 2 s)
+# model PA_scalar ws wfr wt mean std max min PA1 PA2 PA3 PA4 PA5 PA10 PA20 PA30 PA40 PA50 PA60 PA70 PA80 PA90 PA95
+Zwicker1999_Widmann1992       123.924            0     0.347296          NaN      119.263      2.76314      124.076      114.066      123.983       123.84      123.718      123.547      123.344      122.891      122.155      121.361      120.411      119.185      118.114      117.031      116.423      115.593      115.155
+More2010                      165.782            0     0.347296     0.561993      157.133      5.68874      169.253      145.469      168.473      167.215      166.999      166.429      166.038      164.363      162.462      160.728      158.463      157.119      155.434       154.31      152.111      148.745       147.23
+Di2016                        126.925            0     0.347296     0.154027      121.967      2.75477       126.65      116.807      126.486      126.396      126.341      126.259      126.108      125.497      124.976      124.194      122.943      121.848      120.759      119.712      118.973      118.502      118.035

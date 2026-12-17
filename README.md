@@ -58,14 +58,10 @@ This solver takes the aerodynamic input from the LOPNOR_BEMTcpu solver and calcu
  
  ## 3. LOPNOR_Signal
 
- This is a signal processing solver which reads a time-pressure history and calcualtes corresponding power-spectrum density and SPL with different window-ing functions and varying frequency resolutions. To use, you have to run the following command: 
+ This is a signal processing solver which reads a time-pressure history and calcualtes corresponding power-spectrum density and SPL with different window-ing functions and varying frequency resolutions. The current version outputs as well sound quality metrics and corresponding psychoacoustic annoyance metrics in addition to spectrogram and audible sound files(wav files). To use, copy the corresponding binary [win/linux/mac] to the folder where the signal file and input file *.i are located and execute the following command: 
  ```text
- LOPNOR_Signal -i inputfile.txt -n FrequncyNumber -spl -w hann
+ LOPNOR_Signal input_file.i
 ```
-  -- inputfile.txt this is the time-pressure hisotry file.
-  -- FrequencyNumber which is the frequency number and determine the resolution of the outptu
-  -- -spl is the output flag (here it is spl) and if you want psd then it should be -psd
-  -- -w windowing function option: hann, hamm, balckman, welch and rect
 
 
 ## 4. LOPNOR_FWH-FD

@@ -1,0 +1,29 @@
+# LOPNOR_signal - sound quality metrics (C++ port of SQAT, https://github.com/ggrecow/SQAT)
+# case_file = rotor_probe.i
+# input_file = ./rotor_probe.dat
+# fs_input_Hz = 25600
+# fs_analysis_Hz = 48000
+# preprocessing = mean 101325 Pa removed; signal periodically repeated 5 times; resampled from 25600 Hz to 48000 Hz; 
+# duration_s = 2.99998
+# time_skip_s = 0.5
+# loudness_field = free
+# ---------------- scalar values
+# LZeq_dB = 99.2861
+# LAeq_dBA = 89.341
+# LCeq_dBC = 99.1261
+# LAFmax_dBA = 89.7436
+# LASmax_dBA = 89.1586
+# N_stationary_sone = 89.7371   (ISO 532-1 method for stationary signals)
+# LN_stationary_phon = 104.876
+# LLP_phon = 104.713   (energy mean of the time-varying loudness level)
+# N5_over_N95 = 1.07708
+# fluctuation_strength_method = time_varying (2 s windows)
+# sharpness_weighting = DIN45692
+# ---------------- statistics of the time-varying metrics (after time_skip; Xn = value exceeded n% of the time)
+# metric unit model mean std max min X1 X2 X3 X4 X5 X10 X20 X30 X40 X50 X60 X70 X80 X90 X95
+Loudness               sone   ISO532-1          88.6632      2.22257      92.9599      84.1974      92.5313      92.3461      92.2074       92.049      91.9797      91.6086      90.9413       90.323      89.6055      88.7473      87.6553      86.9599      86.3519      85.7939      85.3974
+LoudnessLevel          phon   ISO532-1          104.698     0.361863      105.385      103.957      105.319       105.29      105.268      105.243      105.232      105.174      105.069       104.97      104.855      104.716      104.538      104.423      104.322      104.228      104.161
+Sharpness              acum   DIN45692          1.62331    0.0613581      1.78308      1.48007      1.74761      1.73431      1.72988      1.72641      1.72307      1.70252      1.68046      1.65914      1.63854      1.62292       1.6083       1.5903      1.56825      1.53525      1.52179
+Roughness              asper  Daniel1997        1.38018    0.0402214      1.40664      1.29659      1.40664      1.40664      1.40664      1.40664      1.40664      1.40561      1.40561      1.40378      1.40378       1.3936       1.3936       1.3815      1.29659      1.29659      1.29659
+FluctuationStrength    vacil  Osses2016        0.319837  0.000745935      0.32034     0.318761      0.32034      0.32034      0.32034      0.32034      0.32034      0.32034      0.32034     0.319908     0.319908     0.320124     0.318761     0.318761     0.318761     0.318761     0.318761
+Tonality               tu     Aures1985        0.234497    0.0285662     0.255017     0.174607     0.252266     0.252266     0.252266     0.252266     0.252266     0.252014     0.251064      0.24899     0.248314     0.248296     0.246921     0.243039       0.1887     0.174607     0.174607
